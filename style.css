@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+ 
+body {
+    background: linear-gradient(135deg, #2b0036, #5a006d, #7b008f);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+ 
+.page {
+    display: none;
+    text-align: center;
+    width: 90%;
+    max-width: 500px;
+    animation: fadeIn 1s;
+}
+ 
+.active {
+    display: block;
+}
+ 
+h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+ 
+.subtitle {
+    opacity: 0.8;
+    margin-bottom: 20px;
+}
+ 
+.btn {
+    background: #ff1493;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 40px;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    box-shadow: 0 0 20px #ff1493;
+    transition: 0.3s;
+}
+ 
+.btn:hover {
+    transform: scale(1.08);
+}
+ 
+.cute {
+    width: 150px;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 0 20px white);
+}
+ 
+.progress-container {
+    width: 100%;
+    height: 15px;
+    background: rgba(255,255,255,.2);
+    border-radius: 50px;
+    margin: 20px 0;
+    overflow: hidden;
+}
+ 
+.progress {
+    height: 100%;
+    width: 0%;
+    background: #ff1493;
+    border-radius: 50px;
+    transition: 2s;
+}
+ 
+.card {
+    background: rgba(255,255,255,.1);
+    padding: 18px;
+    border-radius: 15px;
+    margin: 12px 0;
+    backdrop-filter: blur(10px);
+}
+ 
+.envelope {
+    font-size: 100px;
+    cursor: pointer;
+    animation: bounce 1.5s infinite;
+}
+ 
+.note {
+    background: white;
+    color: #444;
+    padding: 25px;
+    border-radius: 20px;
+    line-height: 1.8;
+}
+ 
+.heart {
+    position: absolute;
+    color: pink;
+    animation: float 8s linear infinite;
+}
+ 
+@keyframes float {
+    0% {
+        transform: translateY(100vh);
+    }
+    100% {
+        transform: translateY(-100vh);
+    }
+}
+ 
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+ 
+@keyframes bounce {
+    50% {
+        transform: translateY(-10px);
+    }
+}
